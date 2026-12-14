@@ -2,10 +2,10 @@
 
 import os
 
-# Version 4: raccoons washing grapes.
+# Version 1 (champion): driveway video over mother.
 LINE = (
-    "He whispers 'please don't die' like I chose this. I was at 80% "
-    "when he found the raccoons washing grapes."
+    "Three percent left, and he's spending it on a video of a man "
+    "pressure-washing a driveway. His mother called twice."
 )
 
 
