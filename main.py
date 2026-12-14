@@ -2,10 +2,10 @@
 
 import os
 
-# Version 3: the stranger's fridge.
+# Version 4: raccoons washing grapes.
 LINE = (
-    "I'm at 3% because he watched 47 minutes of a stranger "
-    "organizing a fridge. His own fridge is empty."
+    "He whispers 'please don't die' like I chose this. I was at 80% "
+    "when he found the raccoons washing grapes."
 )
 
 
