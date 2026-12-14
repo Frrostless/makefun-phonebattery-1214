@@ -2,10 +2,10 @@
 
 import os
 
-# Version 1 (champion): driveway video over mother.
+# Version 2: screen time versus steps.
 LINE = (
-    "Three percent left, and he's spending it on a video of a man "
-    "pressure-washing a driveway. His mother called twice."
+    "His screen time says 9 hours. His steps say 400. I'm at 3% "
+    "and somehow I'm the one who needs rest."
 )
 
 
