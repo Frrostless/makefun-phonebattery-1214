@@ -2,10 +2,10 @@
 
 import os
 
-# Version 2: screen time versus steps.
+# Version 3: the stranger's fridge.
 LINE = (
-    "His screen time says 9 hours. His steps say 400. I'm at 3% "
-    "and somehow I'm the one who needs rest."
+    "I'm at 3% because he watched 47 minutes of a stranger "
+    "organizing a fridge. His own fridge is empty."
 )
 
 
